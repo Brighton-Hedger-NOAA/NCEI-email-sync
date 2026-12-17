@@ -26,7 +26,6 @@ The script is tuned to the email subjects used by NCEI:
 
 - `data submission confirmation`
 - `NCEI acceptance confirmation`
-- `NCEI online publication confirmation`
 
 It extracts the `Reference ID`, normalizes status to `SUBMITTED` or `ACCEPTED`, and keeps the accession URL when present.
 
