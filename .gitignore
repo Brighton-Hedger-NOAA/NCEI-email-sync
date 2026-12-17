@@ -1,0 +1,16 @@
+# Local config
+.env
+.env.*
+!.env.example
+
+# Local runtime artifacts
+*.log
+*.tmp
+*.bak
+
+# PowerShell output
+*.ps1.xml
+
+# OS files
+Thumbs.db
+.DS_Store
