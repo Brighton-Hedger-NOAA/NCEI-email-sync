@@ -1,6 +1,6 @@
 # NCEI-email-sync
 
-This repository contains a Google Apps Script and supporting scripts for monitoring NCEI email confirmations and sending the matching records to an Oracle ORDS endpoint.
+This repository outlines an automated workflow for monitoring NCEI email confirmations and sending matching records to an Oracle ORDS endpoint for database status updates. It includes a Google Apps Script and supporting sync scripts.
 
 ![NCEI email workflow diagram](<images/NCEI%20Email%20Automation%20Pipeline.png>)
 
