@@ -11,6 +11,16 @@ This repository outlines an automated workflow for monitoring NCEI email confirm
 - `scripts/ords-handler.sql` – example Oracle ORDS handler pattern without private database details.
 - `.env.example` – local template for ORDS and file-path settings.
 
+## Suggested implementation path
+
+1. Add the Apps Script to Google Workspace.
+2. Configure the recurring trigger in Apps Script for the Gmail check.
+3. If your Oracle environment is directly reachable, let the Apps Script call ORDS directly.
+4. If the Oracle environment is private or isolated, set up a Windows Task Scheduler entry on a workstation that can reach both Google Drive and the internal Oracle system.
+5. Deploy the ORDS endpoint into your Oracle environment.
+6. Create your local `.env` values and validate the PowerShell sync from a test folder if you use that bridge.
+7. Map the incoming records into your local Oracle table logic and APEX workflow.
+
 ## Google Apps Script setup
 
 1. Open Google Apps Script and create a new project.
@@ -73,12 +83,3 @@ This project is licensed under the Department of Commerce software notice below:
 
 See the [LICENSE](LICENSE) file for the full text.
 
-## Suggested implementation path
-
-1. Add the Apps Script to Google Workspace.
-2. Configure the recurring trigger in Apps Script for the Gmail check.
-3. If your Oracle environment is directly reachable, let the Apps Script call ORDS directly.
-4. If the Oracle environment is private or isolated, set up a Windows Task Scheduler entry on a workstation that can reach both Google Drive and the internal Oracle system.
-5. Deploy the ORDS endpoint into your Oracle environment.
-6. Create your local `.env` values and validate the PowerShell sync from a test folder if you use that bridge.
-7. Map the incoming records into your local Oracle table logic and APEX workflow.
